@@ -1,0 +1,9 @@
+celery==5.5.2
+jsonrpc==3.0.1
+py4web==1.20250518.1
+pydal==20250501.2
+python_memcached==1.62
+redis==6.1.0
+Requests==2.32.3
+websocket_client==1.8.0
+yatl==20230507.3

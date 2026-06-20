@@ -1,0 +1,20 @@
+.venv
+.env
+*.pyc
+__pycache__/
+*.db
+*.table
+sql.log
+cookies.txt
+.DS_Store
+password.txt
+
+apps/.service/
+
+# py4web framework scaffolding/examples, not part of this project
+apps/_dashboard/
+apps/_documentation/
+apps/_default/
+apps/_minimal/
+apps/_scaffold/
+apps/showcase/
